@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Secure Chat | Chat</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body class="chat-page">
+        <div class="chat-layout">
+            <aside class="sidebar">
+                <h2>Secure Chat</h2>
+                <p class="current-user">
+                    Logged in as <strong id="current-user">...</strong>
+                    <span id="role-badge" class="role-badge"></span>
+                </p>
+
+                <a id="admin-link" class="admin-link" href="admin.html" hidden>Admin panel</a>
+
+                <h3>Users</h3>
+                <ul id="user-list" class="user-list"></ul>
+
+                <button id="logout-btn" class="btn btn-secondary">Log out</button>
+            </aside>
+
+            <main class="chat-main">
+                <header class="chat-header">
+                    <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false">
+                        Menu
+                    </button>
+                    <h1>General</h1>
+                    <span id="status" class="status">Loading...</span>
+                </header>
+
+                <section id="messages" class="messages" aria-live="polite"></section>
+
+                <form id="message-form" class="message-form">
+                    <input
+                        type="text"
+                        id="message-input"
+                        placeholder="Type a message..."
+                        maxlength="500"
+                        autocomplete="off"
+                        required
+                    />
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </form>
+            </main>
+        </div>
+
+        <script src="js/chat.js"></script>
+        <script src="js/sidebar.js"></script>
+    </body>
+</html>
